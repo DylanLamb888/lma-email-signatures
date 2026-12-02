@@ -1,0 +1,11 @@
+# built files
+site/
+* - EMAIL SIGNATURE.png
+* - EMAIL SIGNATURE.pdf
+edits-log.jsonl
+.vercel
+.env*
+__pycache__/
+.DS_Store
+.venv/
+.vercel-link/

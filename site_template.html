@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VENUE Email Signatures · La Maison Ani</title>
+<link rel="preload" href="fonts/caslon224-book.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face { font-family: 'Caslon 224'; src: url(fonts/caslon224-book.woff) format('woff'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Caslon 224'; src: url(fonts/caslon224-book-italic.woff) format('woff'); font-weight: 400; font-style: italic; font-display: swap; }
+:root {
+  --shell: #F2E5DF;    /* 7604 C */
+  --blush: #F1E7E6;    /* 5245 C */
+  --linen: #E4DACA;    /* 4043 C */
+  --stone: #D9C8B3;    /* 482 C */
+  --rose:  #C39D96;    /* 7612 C */
+  --bark:  #68554D;    /* 7615 C */
+  --ink:   #776A60;    /* the signature type colour */
+  --paper: #FBF7F5;
+  --display: 'Caslon 224', 'Big Caslon', Georgia, serif;
+  --serif: 'Caslon 224', Georgia, serif;
+  --radius: 10px;
+  --sig-w: WIDTHpx;
+}
+* { box-sizing: border-box; }
+html { -webkit-font-smoothing: antialiased; }
+body { margin: 0; color: var(--bark); font-family: var(--serif); font-size: 16px; line-height: 1.6; background: var(--paper); min-height: 100vh; }
+main { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 56px 28px 96px; }
+
+/* ---------- intro ---------- */
+.intro { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 0 0 40px; }
+.intro .logo { display: block; width: 250px; height: auto; margin: 0 0 32px; }
+.intro h1 { font-family: var(--display); font-weight: 400; font-size: 36px; line-height: 42px; margin: 0 0 20px; color: var(--bark); }
+.intro .how { margin: 0; max-width: 560px; color: var(--ink); }
+.intro b { font-weight: 400; font-style: italic; color: var(--bark); }
+
+/* ---------- finder ---------- */
+.finder { position: sticky; top: 0; z-index: 5; margin: 0 -28px 28px; padding: 16px 28px;
+  background: rgba(251,247,245,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  display: flex; align-items: center; gap: 20px; }
+.finder::after { content: ""; position: absolute; left: 28px; right: 28px; bottom: 0; height: 1px; background: var(--stone); }
+.search { position: relative; flex: 1; max-width: 420px; }
+.search svg { position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; stroke: var(--rose); }
+.search input { width: 100%; border: 0; background: transparent; padding: 10px 0 10px 28px;
+  font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--bark); transition: border-color .3s; }
+.search input::placeholder { color: var(--ink); opacity: 1; }
+.search input:focus { outline: none; }
+.finder:focus-within::after { background: var(--bark); }
+.count { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ink); margin-left: auto; white-space: nowrap; }
+
+/* ---------- cards ---------- */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 490px), 1fr)); gap: 28px; align-items: start; }
+.card {
+  background: #fff; padding: 28px 32px 24px; position: relative;
+  border: 1px solid var(--linen); border-radius: var(--radius);
+}
+.card[hidden] { display: none; }
+.card header { margin-bottom: 22px; }
+.card h2 { font-family: var(--display); font-weight: 400; font-size: 27px; line-height: 1.15; margin: 0; color: var(--bark); }
+.role { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ink); margin: 2px 0 0; }
+.sig { max-width: var(--sig-w); position: relative; }
+.sig { container-type: inline-size; }
+.sig .hint { position: absolute; left: 36%; right: 20%; top: 50%; transform: translateY(-50%); text-align: center; white-space: nowrap; font-style: italic; font-size: 2.6cqw; color: var(--ink); }
+.sig img { display: block; width: 100% !important; max-width: var(--sig-w); height: auto !important; border: 0; transition: opacity .4s; }
+.sig.busy img { opacity: .35; }
+
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; margin-top: 20px; }
+.actions > * { white-space: nowrap; }
+button { font: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--bark); outline-offset: 3px; }
+input:focus-visible { outline: none; }
+.copy {
+  font-family: var(--serif); font-size: 16px; letter-spacing: .02em;
+  color: var(--paper); background: var(--bark); border: 0; border-radius: 6px; padding: 9px 22px; min-height: 44px;
+  transition: background .25s;
+}
+.copy:hover { background: #57473f; }
+.copy.done { background: #fff; color: var(--bark); box-shadow: inset 0 0 0 1px var(--bark); }
+.copy:disabled { background: var(--stone); cursor: default; }
+.edit, .dl {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0; background: none; border: 0;
+  font-family: var(--serif); font-size: 16px; color: var(--ink);
+  text-decoration: underline; text-decoration-color: var(--rose); text-underline-offset: 5px; text-decoration-thickness: 1px;
+  transition: color .25s, text-decoration-color .25s;
+}
+.edit:hover, .dl:hover { color: var(--bark); text-decoration-color: var(--bark); }
+.dl[hidden] { display: none; }
+
+/* drawer */
+.drawer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s cubic-bezier(.2,.7,.2,1); }
+.drawer.open { grid-template-rows: 1fr; }
+.drawer > div { overflow: hidden; }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 20px; padding-top: 22px; margin-top: 22px; border-top: 1px solid var(--blush); max-width: var(--sig-w); }
+label { display: block; grid-column: span 2; font-family: var(--serif); font-style: italic; font-size: 15px; color: var(--ink); }
+label.half { grid-column: span 1; }
+input:not([type=search]) {
+  display: block; width: 100%; margin: 4px 0 12px; border: 0; border-bottom: 1px solid var(--stone); background: transparent; padding: 6px 0;
+  font-family: var(--serif); font-style: normal; font-size: 17px; color: var(--bark); border-radius: 0; transition: border-color .25s;
+}
+input:focus { border-bottom-color: var(--bark); box-shadow: 0 1px 0 var(--bark); }
+.formfoot { grid-column: span 2; display: flex; align-items: center; gap: 18px; margin-top: 6px; }
+.make {
+  font-family: var(--serif); font-size: 16px; letter-spacing: .02em; min-height: 44px; border-radius: 6px;
+  color: var(--bark); background: transparent; border: 1px solid var(--bark); padding: 10px 20px; transition: background .25s, color .25s;
+}
+.make:hover { background: var(--bark); color: #fff; }
+.make:disabled { opacity: .5; cursor: default; }
+.msg { font-style: italic; font-size: 14px; color: var(--ink); }
+.msg.err { color: #a4554f; }
+
+/* new starter */
+.card.new { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, var(--sig-w)) 1fr; gap: 12px 48px; align-items: start; }
+.card.new header { grid-column: 1 / -1; margin-bottom: 8px; }
+.card.new .lede { margin: 6px 0 0; font-style: italic; color: var(--ink); font-size: 15px; }
+.card.new form { margin-top: 0; padding-top: 0; border-top: 0; }
+.card.new .actions { margin-top: 18px; }
+
+.empty { display: none; grid-column: 1 / -1; text-align: center; font-style: italic; color: var(--ink); padding: 40px 0; }
+.empty.show { display: block; }
+
+footer { margin: 72px auto 0; max-width: 960px; text-align: center; font-size: 14px; font-style: italic; color: var(--ink); }
+footer span { display: block; width: 40px; height: 1px; background: var(--rose); margin: 0 auto 18px; }
+
+/* toast */
+.toast { position: fixed; left: 50%; bottom: 32px; z-index: 20; transform: translate(-50%, 24px); opacity: 0; pointer-events: none;
+  background: var(--bark); color: #fff; padding: 18px 26px; border-radius: var(--radius); display: flex; align-items: flex-start; gap: 14px; width: max-content; max-width: min(600px, calc(100vw - 32px));
+  box-shadow: 0 20px 40px -18px rgba(60,45,40,.6); transition: opacity .35s, transform .45s cubic-bezier(.2,.7,.2,1); }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+.toast b { font-family: var(--serif); font-weight: 400; font-size: 17px; line-height: 24px; }
+.toast i { color: var(--shell); font-size: 15px; line-height: 24px; }
+.toast svg { width: 18px; height: 18px; stroke: var(--rose); flex: none; margin-top: 3px; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media (max-width: 820px) {
+  main { padding: 28px 18px 72px; }
+  .finder { margin: 0 -18px 20px; padding: 12px 18px; }
+  .finder::after { left: 18px; right: 18px; }
+  .intro .logo { width: 200px; margin-bottom: 24px; }
+  .intro h1 { font-size: 32px; }
+  .card { padding: 22px 18px 20px; }
+  .card.new { grid-template-columns: 1fr; }
+  .count { display: none; }
+}
+@media (max-width: 520px) {
+  label.half { grid-column: span 2; }
+  .toast { bottom: 16px; padding: 14px 18px; }
+}
+</style></head><body>
+<main>
+  <header class="intro">
+    <img class="logo" src="img/logo.svg" width="250" height="84" alt="la maison ani by Chef Izu">
+    <h1>VENUE Email Signatures</h1>
+    <p class="how">Find your name, click <b>Copy Signature</b> and paste it into your Outlook signature settings. If a detail is wrong, click <b>Edit Details</b> first.</p>
+  </header>
+
+  <div class="finder" id="finder">
+    <label class="search" aria-label="Find your name">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21" stroke-linecap="round"/></svg>
+      <input type="search" id="q" placeholder="Find your name" autocomplete="off">
+    </label>
+    <span class="count" id="count">COUNT signatures</span>
+  </div>
+
+  <div class="grid" id="grid">
+CARDS
+    <p class="empty" id="none">No one by that name. If you're new, use the form below.</p>
+    <article class="card new" data-name="" style="--i: COUNT">
+      <header>
+        <h2>New to the Team or Not Listed</h2>
+        <p class="lede">Fill in your details to make your signature.</p>
+      </header>
+      <div>
+        <div class="sig" id="s-new"><img src="img/blank.png" width="WIDTH" height="HEIGHT" alt="" style="width:WIDTHpx;height:HEIGHTpx"><span class="hint">Your signature will appear here</span></div>
+        <div class="actions"><button class="copy" onclick="copySig('s-new', this)" disabled>Copy Signature</button><a class="dl" hidden>Download Image</a></div>
+      </div>
+      FORM_NEW
+    </article>
+  </div>
+
+  <footer><span></span>If pasting does not work, click Download Image and insert the file as a picture.</footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 12.5 9.5 18 20 6.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <b>Copied</b><i>In Outlook, open Settings, then Signatures. Clear the old signature, paste, save, then choose it for new emails and for replies.</i>
+</div>
+
+<script>
+const W = WIDTH, H = HEIGHT;
+function field(form, n) { return form.querySelector('[name=' + n + ']').value; }
+function toggle(id, btn) {
+  const d = document.getElementById('d-' + id), open = d.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open);
+  btn.textContent = open ? 'Close' : 'Edit Details';
+  if (open) setTimeout(() => d.querySelector('input').focus({ preventScroll: true }), 300);
+}
+async function remake(id, form) {
+  const msg = form.querySelector('.msg'), btn = form.querySelector('.make'), box = document.getElementById(id);
+  msg.className = 'msg'; msg.textContent = 'Making your signature...'; btn.disabled = true; box.classList.add('busy');
+  try {
+    const r = await fetch('/api/render', { method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({ name: field(form, 'name'), title: field(form, 'title'), email: field(form, 'email'),
+        phones: [field(form, 'phone1'), field(form, 'phone2')] }) });
+    const out = await r.json();
+    if (!r.ok) { msg.className = 'msg err'; msg.textContent = out.error || 'Something went wrong. Try again.'; return; }
+    box.innerHTML = '<img width="' + W + '" height="' + H + '" style="width:' + W + 'px;height:' + H + 'px;display:block;border:0" alt="' +
+      field(form, 'name').replace(/[<>&"]/g, '') + ', La Maison Ani VENUE" src="data:image/png;base64,' + out.png + '">';
+    const copy = box.closest('.card').querySelector('.copy');
+    copy.disabled = false; copy.textContent = 'Copy Signature'; copy.classList.remove('done');
+    const dl = box.closest('.card').querySelector('.dl');
+    dl.href = 'data:image/png;base64,' + out.png; dl.hidden = false;
+    dl.download = field(form, 'name').replace(/[^\p{L}\p{N} .'-]/gu, '') + ' - La Maison Ani signature.png';
+    msg.textContent = 'Updated. Now click Copy Signature.';
+  } catch (e) { msg.className = 'msg err'; msg.textContent = 'Something went wrong. Try again.'; }
+  finally { btn.disabled = false; box.classList.remove('busy'); }
+}
+async function dataUrl(img) {
+  if (img.src.startsWith('data:')) return img.src;
+  const b = await (await fetch(img.src)).blob();
+  return await new Promise(ok => { const fr = new FileReader(); fr.onload = () => ok(fr.result); fr.readAsDataURL(b); });
+}
+let toastTimer;
+async function copySig(id, btn) {
+  const img = document.getElementById(id).querySelector('img');
+  if (!img || btn.disabled) return;
+  const src = await dataUrl(img);
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const tag = '<img src="' + src + '" width="' + W + '" height="' + H + '" alt="' + esc(img.alt) +
+    '" style="width:' + W + 'px;height:' + H + 'px;display:block;border:0">';
+  try {
+    await navigator.clipboard.write([new ClipboardItem({
+      'text/html': new Blob([tag], {type: 'text/html'}),
+      'text/plain': new Blob([img.alt], {type: 'text/plain'}) })]);
+  } catch (e) {
+    const tmp = document.createElement('div'); tmp.innerHTML = tag; document.body.appendChild(tmp);
+    const r = document.createRange(); r.selectNode(tmp);
+    getSelection().removeAllRanges(); getSelection().addRange(r);
+    document.execCommand('copy'); getSelection().removeAllRanges(); tmp.remove();
+  }
+  document.querySelectorAll('.copy.done').forEach(b => { b.classList.remove('done'); b.textContent = 'Copy Signature'; });
+  btn.textContent = 'Copied'; btn.classList.add('done');
+  const t = document.getElementById('toast'); t.classList.add('show');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 12000);
+}
+// finder
+const q = document.getElementById('q'), cards = [...document.querySelectorAll('.card:not(.new)')];
+q.addEventListener('input', () => {
+  const s = q.value.trim().toLowerCase(); let n = 0;
+  cards.forEach(c => { const hit = !s || c.dataset.name.includes(s); c.hidden = !hit; if (hit) n++; });
+  document.getElementById('count').textContent = n + (n === 1 ? ' signature' : ' signatures');
+  document.getElementById('none').classList.toggle('show', n === 0);
+});
+</script>
+</body></html>

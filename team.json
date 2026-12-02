@@ -1,0 +1,5 @@
+[
+ {"label": "ONE", "name": "Team Member One", "title": "Job Title", "email": "one@yourrestaurant.com", "phones": ["+00 000 000 0000"]},
+ {"label": "TWO", "name": "Team Member Two", "title": "Job Title", "email": "two@yourrestaurant.com", "phones": []},
+ {"label": "THREE", "name": "Team Member Three", "title": "Job Title", "email": "three@yourrestaurant.com", "phones": ["+00 000 000 0000", "+00 000 000 0001"]}
+]
