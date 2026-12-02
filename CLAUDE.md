@@ -4,7 +4,8 @@ This repository is a working email signature tool for La Maison Ani restaurants.
 helping wants the same tool for another restaurant in the group. Follow the steps below in order. Each
 step ends with a check. Do not start the next step until the check passes.
 
-If you are reading this on GitHub, clone the repository first and work inside the cloned folder.
+If you already have this folder on the computer, for example from a zip file, work inside it and start
+at Step 1. If you are reading this on GitHub, clone the repository first and work inside the cloned folder.
 
 ```bash
 git clone https://github.com/DylanLamb888/lma-email-signatures.git signatures-<restaurant>
@@ -27,7 +28,7 @@ git clone https://github.com/DylanLamb888/lma-email-signatures.git signatures-<r
 - This repository is public. Once `team.json` holds real staff, never push this folder to a public
   repository. Keep it on this computer or in a private repository.
 - One folder and one Vercel project for each restaurant. For a second restaurant, clone the repository
-  again into a folder with that restaurant's name and repeat the steps.
+  again, or unzip the zip file again, into a folder with that restaurant's name and repeat the steps.
 - Never type a password or create an account for them.
 
 ## What the Tool Does
